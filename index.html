@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Plateful</title>
+<meta name="description" content="A free, beginner-friendly calorie and weight tracker with 5,000+ USDA foods. No account needed. Your diary stays on your phone.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Plateful">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icons/icon-192.png"><link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="theme-color" content="#ffd23f" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#452050" media="(prefers-color-scheme: dark)">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Gabarito:wght@600;700;800&display=swap">
+<link rel="stylesheet" href="app.css"></head>
+<body>
+<div class="stage">
+<aside class="blurb">
+<h2>Know what's on your plate</h2>
+<p>Log what you eat, watch your trend, and see whether to eat a little less, a little more, or stay as you are.</p>
+<h3>Put it on your iPhone</h3>
+<ol><li>Open this page in Safari on your phone.</li><li>Tap Share, then Add to Home Screen.</li><li>Open Plateful from its new icon and set up your plan there.</li></ol>
+</aside>
+<div class="phone" id="phone">
+<main id="view" tabindex="-1"><div class="splash"><h1>Plateful</h1><p id="splashmsg">Setting the table…</p></div></main>
+<nav id="tabs" aria-label="Main" hidden></nav>
+<div id="shade" hidden></div>
+<div id="sheet" role="dialog" aria-modal="true" aria-label="Details" tabindex="-1" hidden></div>
+<div id="tour" hidden></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<input type="file" id="fileBackup" accept=".json,application/json" hidden><input type="file" id="fileMeal" accept="image/*" hidden><input type="file" id="fileLabel" accept="image/*" hidden>
+</div></div>
+<script src="foods.js"></script><script src="app.js"></script>
+</body></html>

@@ -1,0 +1,157 @@
+White rice, cooked|nasi steamed|Rice, white, cooked, no added fat|1 cup
+Brown rice, cooked||Rice, brown, cooked, no added fat|1 cup
+Fried rice|nasi|Rice, fried|
+Chicken fried rice||Rice, fried, with chicken|
+Pasta, cooked|spaghetti macaroni penne|Pasta, cooked|
+Spaghetti with meat sauce|bolognese bolognaise pasta|Pasta with tomato-based sauce and meat, home recipe|
+Noodles, cooked|mee mie|Noodles, cooked|
+Instant noodles in soup|ramen maggi indomie cup|Soup, ramen noodles, water added|
+Ramen bowl, restaurant style|noodles|Ramen bowl|
+White bread|toast slice|Bread, white|
+Wholemeal bread|brown whole wheat toast slice|Bread, whole wheat|
+Naan|bread indian|Bread, naan|
+Chapati|roti chapatti bread indian|Bread, chappatti or roti|
+Paratha|bread indian roti prata|Bread, paratha|
+Pita bread||Bread, pita|
+Bagel||Bagel|
+Flour tortilla|wrap|Tortilla, flour|
+Oatmeal, made with water|oats porridge|Oatmeal, regular or quick, made with water, no added fat|
+Oatmeal, made with milk|oats porridge|Oatmeal, regular or quick, made with milk, no added fat|
+Corn flakes|cornflakes cereal|Cereal, corn flakes, plain|
+Granola|muesli cereal|Cereal, granola|
+Boiled potato|potatoes|Potato, boiled, from fresh, peel not eaten, no added fat|
+Baked potato|jacket|Potato, baked|
+French fries|chips fry|Potato, french fries|
+Quinoa, cooked||Quinoa, no added fat|
+Chicken breast, grilled, no skin||Chicken breast, grilled without sauce, skin not eaten|
+Chicken breast, baked, no skin|roasted|Chicken breast, baked, broiled, or roasted, skin not eaten, from raw|
+Chicken thigh, roasted, with skin|baked|Chicken thigh, baked, broiled, or roasted, skin eaten, from raw|
+Fried chicken thigh|kfc ayam goreng|Chicken thigh, fried, coated, skin / coating eaten, from restaurant|
+Fried chicken breast|kfc|Chicken breast, fried, coated, skin / coating eaten, from fast food / restaurant|
+Fried chicken drumstick|leg kfc|Chicken drumstick, fried, coated, skin / coating eaten, from fast food / restaurant|
+Chicken nuggets|mcnuggets|Chicken nuggets|
+Minced beef, cooked|ground mince|Beef, ground|
+Steak|beef sirloin|Beef, steak|
+Pork chop|grilled|Pork, chop, fat eaten not specified|
+Bacon, cooked|rasher|Pork bacon, smoked or cured, cooked|
+Pork sausage|link|Pork sausage|
+Lamb chop|mutton|Lamb, chop|
+Chicken curry|kari|Chicken curry|
+Beef curry|kari rendang|Beef curry|
+Vegetable curry|kari|Vegetable curry|
+Salmon, baked|fish|Fish, salmon, baked or broiled|
+White fish, baked|cod|Fish, cod, baked or broiled|
+Fried fish|cod battered|Fish, cod, fried|
+Canned tuna|tin fish|Fish, tuna, canned|
+Prawns, boiled|shrimp|Shrimp, steamed or boiled|
+Boiled egg|poached hard eggs|Egg, whole, boiled or poached|
+Fried egg|eggs|Egg, whole, fried with oil|
+Scrambled eggs or omelette|egg omelet|Egg omelet or scrambled egg, made with butter|
+Tofu|bean curd soy|Soybean curd|
+Fried tofu|bean curd soy tahu|Soybean curd, deep fried|
+Lentil dal|daal dhal lentils|Dal|
+Chickpeas|garbanzo|Chickpeas, from canned, no added fat|
+Black beans||Black beans, from canned, no added fat|
+Baked beans||Baked beans|
+Hummus||Hummus, plain|1 tablespoon
+Falafel||Falafel|
+Whole milk|full cream|Milk, whole|
+Skimmed milk|skim low fat free|Milk, fat free (skim)|
+Semi-skimmed milk|2% reduced fat|Milk, reduced fat (2%)|
+Soy milk, unsweetened|soya|Soy milk, unsweetened|
+Oat milk||Oat milk|
+Almond milk||Almond milk|
+Greek yogurt, plain|yoghurt|Yogurt, Greek, type of milk not specified, plain|
+Fruit yogurt|yoghurt|Yogurt, low fat milk, fruit|
+Plain yogurt|yoghurt curd|Yogurt, whole milk, plain|
+Cheddar cheese|slice|Cheese, Cheddar|1 slice
+Mozzarella cheese||Cheese, Mozzarella|1 slice
+Butter||Butter|1 tablespoon
+Olive oil|cooking|Olive oil|1 tablespoon
+Vegetable oil|cooking|Vegetable oil|1 tablespoon
+Mayonnaise|mayo|Mayonnaise, regular|1 tablespoon
+Ketchup|tomato sauce|Ketchup|1 tablespoon
+Peanut butter|spread|Peanut butter|1 tablespoon
+Jam|jelly spread|Jam|1 tablespoon
+Honey||Honey|1 tablespoon
+Sugar|white|Sugar, white, granulated or lump|1 teaspoon
+Apple|fruit|Apple, raw|
+Banana|fruit|Banana, raw|
+Orange|fruit|Orange, raw|
+Mango|fruit|Mango, raw|1 cup
+Grapes|fruit|Grapes, raw|
+Strawberries|fruit berries|Strawberries, raw|
+Blueberries|fruit berries|Blueberries, raw|
+Watermelon|fruit|Watermelon, raw|
+Pineapple|fruit|Pineapple, raw|
+Dates|kurma fruit|Date|
+Avocado|fruit|Avocado, raw|1 fruit
+Broccoli, cooked|vegetables|Broccoli, fresh, cooked, no added fat|
+Carrots, raw|vegetables|Carrots, raw|
+Spinach, raw|vegetables|Spinach, raw|
+Cucumber|vegetables|Cucumber, raw|
+Tomato|vegetables|Tomatoes, raw|
+Stir-fried vegetables|veg asian|Asian stir fry vegetables, cooked, fat added|
+Green salad, no dressing|lettuce side|Lettuce, salad with assorted vegetables including tomatoes and/or carrots, no dressing|
+Tomato soup||Soup, tomato, canned|
+Chicken noodle soup||Soup, chicken noodle|
+Almonds|nuts|Almonds|
+Cashews|nuts|Cashews|
+Peanuts|nuts|Peanuts|
+Trail mix|nuts|Trail mix|
+Hamburger|burger beef|Hamburger|
+Cheeseburger|burger beef|Cheeseburger|
+Big Mac|burger mcdonalds|Big Mac (McDonalds)|
+Double cheeseburger|burger|Double cheeseburger, from fast food, 2 medium patties|
+Cheese pizza|slice margherita|Pizza, cheese, from restaurant or fast food, medium crust|1 piece
+Pepperoni pizza|slice|Pizza with pepperoni, from restaurant or fast food,  medium crust|1 piece
+Hot dog in a bun|sausage|Hot dog sandwich, on white bun|
+Burrito|wrap mexican|Burrito|
+Taco|mexican|Taco|
+Gyro or kebab in pita|doner shawarma gyros|Gyro sandwich|
+Club sandwich||Club sandwich on white|
+Ham and cheese sandwich||Ham sandwich on white, with cheese|
+Sushi rolls|maki|Sushi roll, California|
+Pad Thai|noodles|Pad Thai|
+Pho with meat|noodle soup vietnamese|Soup, pho, with meat|
+Chicken biryani|briyani rice|Biryani with chicken|
+Biryani with meat|briyani rice mutton lamb beef|Biryani with meat|
+Samosa|curry puff|Samosa|
+Spring roll, fried|egg popiah|Egg roll, meatless|
+Dumplings, steamed|gyoza wonton momo|Wonton, dumpling or pot sticker, steamed|
+Dumplings, fried|gyoza wonton momo|Wonton, dumpling or pot sticker, fried|
+Congee|porridge rice bubur|Congee|
+Chow mein|noodles fried mee goreng|Chow mein or chop suey, various types of meat, with noodles|
+Mac and cheese|macaroni|Macaroni or noodles with cheese|
+Lasagne|lasagna|Lasagna with meat|
+Croissant|pastry|Croissant|
+Muffin|cake|Muffin|
+Pancakes||Pancakes|
+Doughnut|donut|Doughnut|
+Chocolate cake|slice|Cake or cupcake, chocolate with chocolate icing, bakery|
+Cheesecake|slice|Cheesecake, plain|
+Chocolate|milk bar cadbury|Chocolate candy|
+Dark chocolate|bar|Dark chocolate candy|
+Chocolate chip cookie|biscuit|Cookie, chocolate chip|
+Vanilla ice cream||Ice cream, vanilla|
+Potato crisps|chips lays|Potato chips|
+Popcorn||Popcorn|
+Protein bar|nutrition|Nutrition bar (South Beach Living High Protein Bar)|
+Protein powder, whey|shake scoop|Nutritional powder mix, whey based|
+Protein shake, ready to drink|bottle|Nutritional drink or shake, high protein, ready-to-drink|
+Black coffee|brewed americano|Coffee, brewed|
+Latte|coffee|Coffee, Latte|
+Cappuccino|coffee|Coffee, Cappuccino|
+Black tea|plain|Tea, hot, leaf, black|
+Tea with milk|chai|Tea, hot, with milk|
+Bubble tea|boba milk tapioca|Tea, bubble|
+Cola|coke pepsi soda soft drink|Soft drink, cola|
+Diet cola|coke zero pepsi soda soft drink|Soft drink, cola, diet|
+Orange juice||Orange juice, 100%|
+Apple juice||Apple juice, 100%|
+Fruit smoothie||Fruit smoothie|
+Energy drink, Red Bull||Energy drink (Red Bull)|1 can (8.4
+Beer|lager alcohol|Beer|
+Red wine|alcohol|Wine, red|
+White wine|alcohol|Wine, white|
+Coconut water||Coconut water, unsweetened|
