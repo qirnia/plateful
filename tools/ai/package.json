@@ -1,0 +1,10 @@
+{
+  "name": "plateful-ai",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild ai.mjs --bundle --minify --format=esm --platform=browser --target=safari16 --legal-comments=eof --outfile=../../ai.js"
+  },
+  "dependencies": { "@anthropic-ai/sdk": "1.25.0" },
+  "devDependencies": { "esbuild": "^0.25.0" }
+}

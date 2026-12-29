@@ -1,6 +1,6 @@
 // Works offline: use the network when it answers, and the saved copy when it does not.
 // The diary itself is in localStorage; nothing here touches it.
-const C='plateful-2',FILES=['./','app.css','app.js','foods.js','xlsx.js','usda.json','manifest.webmanifest','icons/icon-192.png'];
+const C='plateful-3',FILES=['./','app.css','app.js','foods.js','xlsx.js','usda.json','manifest.webmanifest','icons/icon-192.png'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('plateful-')&&x!==C).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{

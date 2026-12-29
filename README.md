@@ -10,6 +10,7 @@ A free calorie and weight tracker made for beginners. It runs in the browser, wo
 - Searches 5,278 foods from USDA FoodData Central, with real portion sizes or exact grams
 - Charts your weight and tells you whether to eat less, eat more or change nothing
 - Has a short tour, a guide to everyday food and hand-sized portion tips
+- Optional AI: meal photos, label scanning and a coach, using your own Claude API key
 - Exports your whole diary to an Excel file (daily totals, food log and weight)
 - Saves and restores a backup of your diary
 
@@ -21,7 +22,11 @@ A free calorie and weight tracker made for beginners. It runs in the browser, wo
 
 ## Your data
 
-Your diary is stored only on your device. It is not uploaded anywhere, so nobody else can see it and nobody can recover it for you. Save a backup from Settings every couple of weeks.
+Your diary is stored only on your device. There is no online copy, so nobody can recover it for you. Save a backup from Settings every couple of weeks.
+
+## Optional AI
+
+AI is off until you add a Claude API key in Settings. Use is billed by Anthropic to that key. The key is kept in your browser's storage on your device, is sent only to Anthropic, and is left out of backups. While AI is on, photos, questions, your goal, and recent food and weight are sent to Anthropic. Never put a key in this repository.
 
 ## Where the numbers come from
 
@@ -33,4 +38,4 @@ Plateful gives general guidance, not medical advice. Talk to a doctor or dietiti
 
 ## Files
 
-Plain HTML, CSS and JavaScript with no build step. `app.js` is the app, `usda.json` the food data, `xlsx.js` the Excel export, `sw.js` the offline support, and `tools/` holds the scripts that made the food data.
+Plain HTML, CSS and JavaScript with no build step. `app.js` is the app, `usda.json` the food data, `xlsx.js` the Excel export, `sw.js` the offline support, `ai.js` the optional AI (built from `tools/ai`, bundling the Apache-2.0 Anthropic SDK, license in `tools/ai/SDK-LICENSE`), and `tools/` holds the scripts that made the food data.
