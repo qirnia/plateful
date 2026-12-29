@@ -10,6 +10,7 @@ A free calorie and weight tracker made for beginners. It runs in the browser, wo
 - Searches 5,278 foods from USDA FoodData Central, with real portion sizes or exact grams
 - Charts your weight and tells you whether to eat less, eat more or change nothing
 - Has a short tour, a guide to everyday food and hand-sized portion tips
+- Exports your whole diary to an Excel file (daily totals, food log and weight)
 - Saves and restores a backup of your diary
 
 ## Put it on an iPhone
@@ -32,4 +33,4 @@ Plateful gives general guidance, not medical advice. Talk to a doctor or dietiti
 
 ## Files
 
-Plain HTML, CSS and JavaScript with no build step. `app.js` is the app, `usda.json` the food data, `sw.js` the offline support, and `tools/` holds the scripts that made the food data.
+Plain HTML, CSS and JavaScript with no build step. `app.js` is the app, `usda.json` the food data, `xlsx.js` the Excel export, `sw.js` the offline support, and `tools/` holds the scripts that made the food data.
